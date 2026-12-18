@@ -3,13 +3,261 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Testsite1</title>
+  <title>Fyn Roasters — Nordic Specialty Coffee in Odense</title>
+  <meta name="description" content="Small-batch Nordic specialty coffee roasted in the heart of Odense, Denmark. Fresh single-origin beans, brew guides, and wholesale." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-  <main class="hero">
-    <h1>Welcome to Testsite1</h1>
-    <p>Edit this page with the AI bar below or right-click in the Files panel to add pages.</p>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Fyn Roasters Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.6" />
+          <path d="M18 7C12.5 11.5 12.5 24.5 18 29C23.5 24.5 23.5 11.5 18 7Z" stroke="#cf6339" stroke-width="1.6" />
+          <path d="M18 8.5C16.2 14 19.8 22 18 27.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Fyn Roasters</span>
+          <span class="brand-loc">Odense · Est. 2019</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link" aria-current="page">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="brewing.html" class="nav-link">Brew Guide</a>
+        <a href="visit.html" class="nav-link">Visit &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-toggle" id="cart-toggle-btn" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle navigation menu" aria-controls="site-nav" aria-expanded="false">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Small-Batch Nordic Roasting · Odense, Denmark</p>
+          <h1>Clean, expressive coffee roasted for quiet Nordic mornings.</h1>
+          <p class="hero-lead">From our Loring roaster tucked inside Brandts Passage, we roast traceable single-origin harvests to highlight sweetness, clarity, and terroir.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">Explore Fresh Roasts</a>
+            <a href="brewing.html" class="btn btn-secondary">Read the Brew Guide</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>Roast Schedule</dt>
+              <dd>Mon &amp; Thu</dd>
+            </div>
+            <div>
+              <dt>Origin Lots</dt>
+              <dd>100% Traceable</dd>
+            </div>
+            <div>
+              <dt>Odense Café</dt>
+              <dd>Brandts Passage 29</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="roast-card-showcase">
+            <div class="showcase-badge">Fresh Crop · Harvest 2025</div>
+            <svg class="roast-bag-svg" viewBox="0 0 220 260" fill="none">
+              <rect x="35" y="24" width="150" height="212" rx="14" fill="#1d1a17" stroke="#403932" stroke-width="1.75" />
+              <path d="M48 24H172L164 46H56L48 24Z" fill="#27231f" />
+              <rect x="58" y="72" width="104" height="118" rx="6" fill="#f5efe6" />
+              <rect x="58" y="72" width="104" height="24" rx="6" fill="#cf6339" />
+              <text x="110" y="88" text-anchor="middle" fill="#f5efe6" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" letter-spacing="1.6">FYN ROASTERS</text>
+              <text x="110" y="122" text-anchor="middle" fill="#171512" font-size="13.5" font-family="Fraunces, Georgia, serif" font-weight="700">Worka Sakaro</text>
+              <text x="110" y="138" text-anchor="middle" fill="#665c52" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" letter-spacing="0.8">ETHIOPIA · LIGHT ROAST</text>
+              <line x1="74" y1="150" x2="146" y2="150" stroke="#d9cfc2" stroke-width="1" />
+              <text x="110" y="166" text-anchor="middle" fill="#171512" font-size="8.5" font-family="Plus Jakarta Sans, sans-serif">Jasmine · Bergamot · Peach</text>
+              <text x="110" y="181" text-anchor="middle" fill="#cf6339" font-size="8" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" letter-spacing="0.6">250G WHOLE BEAN</text>
+              <circle cx="110" cy="58" r="4" fill="#3f3933" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Current Menu</p>
+            <h2 id="featured-heading">Featured Roasts</h2>
+          </div>
+          <a href="shop.html" class="text-link">View all 6 roasts &rarr;</a>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="roast-pill roast-light">Light Roast</span>
+              <span class="origin-tag">Ethiopia</span>
+            </div>
+            <h3>Ethiopia Yirgacheffe Worka</h3>
+            <p class="tasting-notes">Jasmine blossom, bright bergamot, juicy white peach</p>
+            <p class="product-meta">Washed · 2,050 masl · Filter &amp; Pour-Over</p>
+            <div class="product-footer">
+              <span class="price">135 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="ethiopia-worka" data-name="Ethiopia Yirgacheffe Worka" data-price="135" data-roast="Light">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="roast-pill roast-medium">Medium Roast</span>
+              <span class="origin-tag">Guatemala</span>
+            </div>
+            <h3>Guatemala Antigua Medina</h3>
+            <p class="tasting-notes">Velvety milk chocolate, toasted almond, ripe red plum</p>
+            <p class="product-meta">Washed · 1,550 masl · Filter &amp; Espresso</p>
+            <div class="product-footer">
+              <span class="price">125 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="guatemala-medina" data-name="Guatemala Antigua Medina" data-price="125" data-roast="Medium">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="roast-pill roast-dark">Dark Roast</span>
+              <span class="origin-tag">Sumatra</span>
+            </div>
+            <h3>Sumatra Mandheling Gayo</h3>
+            <p class="tasting-notes">70% dark cacao, cedarwood warmth, spiced dried fig</p>
+            <p class="product-meta">Wet-Hulled · 1,450 masl · Espresso &amp; French Press</p>
+            <div class="product-footer">
+              <span class="price">130 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="sumatra-gayo" data-name="Sumatra Mandheling Gayo" data-price="130" data-roast="Dark">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="small-batch-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Our Philosophy</p>
+            <h2 id="small-batch-heading">Why Small-Batch?</h2>
+          </div>
+          <p class="section-subtitle">Every kilo is profiled with Nordic precision—never rushed, never over-roasted, always shipped at peak aroma.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>12 kg Precision Batches</h3>
+            <p>Small batches give our head roaster complete thermal control, allowing delicate floral and stone-fruit aromatics to develop without roasty bitterness.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Direct Farm Relationships</h3>
+            <p>We partner directly with washing stations and family estates in East Africa and Latin America, paying well above specialty benchmarks.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Roasted Twice Weekly</h3>
+            <p>Orders placed before Wednesday afternoon ship Thursday morning from Odense—resting neatly for 5 days so your first brew blooms effortlessly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <p class="eyebrow">Roastery Dispatch</p>
+            <h2 id="newsletter-heading">Get first access to micro-lots &amp; Odense cuppings.</h2>
+            <p>A calm monthly note when fresh harvests land on the cooling tray. No spam, unsubscribe anytime.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <div class="newsletter-input-group">
+              <input type="email" id="newsletter-email" name="email" placeholder="you@example.dk" required autocomplete="email" />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Fyn Roasters</span>
+        <p>Specialty Nordic coffee roastery &amp; tasting bar in Odense, crafting clean single-origin coffees for home brewers and cafés across Denmark.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Coffee Shop</a></li>
+          <li><a href="brewing.html">Brewing Guide</a></li>
+          <li><a href="visit.html">Visit &amp; Wholesale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Roastery &amp; Bar</h3>
+        <p class="footer-meta">Brandts Passage 29<br />5000 Odense C, Denmark</p>
+        <p class="footer-meta">Mon–Fri: 08:00 – 17:30<br />Sat–Sun: 09:00 – 16:00</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p class="footer-meta"><a href="mailto:hej@fynroasters.dk">hej@fynroasters.dk</a><br />+45 66 14 28 90</p>
+        <p class="footer-meta">CVR: 41289034</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Fyn Roasters Odense. Roasted with care on Funen.</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart" aria-hidden="true" tabindex="-1">
+    <div class="cart-drawer-header">
+      <h2>Your Coffee Bag</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-items-container">
+      <p class="cart-empty">Your bag is currently empty.</p>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cart-total">0 DKK</strong>
+      </div>
+      <p class="cart-shipping-note">Free shipping in Denmark on orders over 350 DKK.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Place Demo Order</button>
+      <p class="form-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
 </body>
 </html>

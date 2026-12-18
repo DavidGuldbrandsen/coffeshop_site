@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Guide &amp; Ratio Calculator — Fyn Roasters Odense</title>
+  <meta name="description" content="Dial in your morning cup with Fyn Roasters' Nordic brew recipes for Pour-Over, French Press, and Espresso plus a live coffee-to-water ratio calculator." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Fyn Roasters Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.75" />
+          <path d="M18 7C12.5 11.5 12.5 24.5 18 29C23.5 24.5 23.5 11.5 18 7Z" stroke="#c85a32" stroke-width="1.75" />
+          <path d="M18 8.5C16.2 14 19.8 22 18 27.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Fyn Roasters</span>
+          <span class="brand-loc">Odense · Est. 2019</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="brewing.html" class="nav-link" aria-current="page">Brew Guide</a>
+        <a href="visit.html" class="nav-link">Visit &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-toggle" id="cart-toggle-btn" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle navigation menu" aria-controls="site-nav" aria-expanded="false">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Extraction &amp; Craft</p>
+        <h1>Nordic Brew Guide</h1>
+        <p class="page-lead">Great coffee starts with balanced water, freshly ground beans, and repeatable ratios. Pick a brew method below or calculate your exact dose.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container brew-layout">
+        <div class="brew-tabs-card">
+          <div class="tab-list" role="tablist" aria-label="Brewing Methods">
+            <button type="button" class="tab-btn is-active" role="tab" id="tab-pourover" aria-selected="true" aria-controls="panel-pourover" data-ratio="16">Pour-Over</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-frenchpress" aria-selected="false" aria-controls="panel-frenchpress" data-ratio="15">French Press</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-espresso" aria-selected="false" aria-controls="panel-espresso" data-ratio="2">Espresso</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-pourover" aria-labelledby="tab-pourover">
+            <div class="brew-header">
+              <div>
+                <h2>V60 / Kalita Pour-Over</h2>
+                <p>Best for Light Roasts (Ethiopia Worka, Colombia El Paraíso). Produces a tea-like body with sparkling fruit clarity.</p>
+              </div>
+            </div>
+            <dl class="brew-specs">
+              <div><dt>Ratio</dt><dd>1 : 16</dd></div>
+              <div><dt>Grind</dt><dd>Medium-Fine</dd></div>
+              <div><dt>Water Temp</dt><dd>94 °C</dd></div>
+              <div><dt>Brew Time</dt><dd>2:55 – 3:15</dd></div>
+            </dl>
+            <ol class="brew-steps">
+              <li><strong>Rinse &amp; Preheat:</strong> Fold your paper filter, place in the dripper, and rinse thoroughly with hot water to eliminate papery taste and warm the vessel.</li>
+              <li><strong>Bloom (0:00 – 0:45):</strong> Add 18 g ground coffee. Pour 50 ml of 94 °C water evenly to saturate all grounds. Give a gentle swirl and let degas.</li>
+              <li><strong>Main Pour (0:45 – 1:45):</strong> Pour slowly in concentric circles up to 288 ml total water, keeping the slurry level steady.</li>
+              <li><strong>Drawdown (1:45 – 3:00):</strong> Swirl once gently to flatten the coffee bed and let the water drain completely before serving.</li>
+            </ol>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-frenchpress" aria-labelledby="tab-frenchpress" hidden>
+            <div class="brew-header">
+              <div>
+                <h2>Nordic French Press</h2>
+                <p>Best for Medium &amp; Dark Roasts (Guatemala Medina, Sumatra Gayo). Rich, syrupy mouthfeel with clean sweetness.</p>
+              </div>
+            </div>
+            <dl class="brew-specs">
+              <div><dt>Ratio</dt><dd>1 : 15</dd></div>
+              <div><dt>Grind</dt><dd>Coarse (Sea Salt)</dd></div>
+              <div><dt>Water Temp</dt><dd>95 °C</dd></div>
+              <div><dt>Brew Time</dt><dd>4:00 + 3:00 Rest</dd></div>
+            </dl>
+            <ol class="brew-steps">
+              <li><strong>Dose &amp; Pour (0:00):</strong> Add 30 g coarse coffee to a warmed carafe. Pour 450 ml of 95 °C water evenly over all grounds.</li>
+              <li><strong>Steep (0:00 – 4:00):</strong> Leave uncovered for four minutes while a golden crust forms on top.</li>
+              <li><strong>Break &amp; Skim (4:00):</strong> Stir the crust gently with a spoon so grounds sink, then skim off floating foam and silt.</li>
+              <li><strong>Settle &amp; Plunge (7:00):</strong> Place the plunger just at the liquid surface—do not press all the way down—and pour slowly for a clean cup.</li>
+            </ol>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso" hidden>
+            <div class="brew-header">
+              <div>
+                <h2>Balanced Modern Espresso</h2>
+                <p>Best for Brazil Daterra, Guatemala Medina, or Sumatra Gayo. Syrupy texture with sweet caramel and cacao finish.</p>
+              </div>
+            </div>
+            <dl class="brew-specs">
+              <div><dt>Ratio</dt><dd>1 : 2</dd></div>
+              <div><dt>Grind</dt><dd>Fine</dd></div>
+              <div><dt>Water Temp</dt><dd>93 °C</dd></div>
+              <div><dt>Shot Time</dt><dd>27 – 32 sec</dd></div>
+            </dl>
+            <ol class="brew-steps">
+              <li><strong>Prep &amp; Dose:</strong> Purge your grouphead, dry the portafilter basket, and dose 18 g of freshly ground espresso.</li>
+              <li><strong>Distribute &amp; Tamp:</strong> Level the bed gently and tamp firmly with even pressure until compact and flat.</li>
+              <li><strong>Extract (1:2):</strong> Lock in and start your timer. Aim for 36 g (approx. 36 ml) liquid espresso in 27–32 seconds.</li>
+              <li><strong>Adjust to Taste:</strong> If sour and fast, grind finer. If bitter and sluggish, grind slightly coarser.</li>
+            </ol>
+          </div>
+        </div>
+
+        <aside class="calculator-card" aria-labelledby="calc-heading">
+          <p class="eyebrow">Live Tool</p>
+          <h2 id="calc-heading">Coffee-to-Water Ratio Calculator</h2>
+          <p class="calc-desc">Enter either your coffee weight or desired water volume—both update live.</p>
+
+          <div class="calc-presets" role="group" aria-label="Ratio presets">
+            <button type="button" class="preset-btn is-active" data-ratio="16" data-label="Pour-Over (1:16)">1:16 Filter</button>
+            <button type="button" class="preset-btn" data-ratio="15" data-label="French Press (1:15)">1:15 Press</button>
+            <button type="button" class="preset-btn" data-ratio="2" data-label="Espresso (1:2)">1:2 Espresso</button>
+          </div>
+
+          <form class="calc-form" id="ratio-calc-form" onsubmit="return false;">
+            <div class="form-field">
+              <label for="calc-ratio">Custom Ratio (1 part coffee to X parts water/yield)</label>
+              <input type="number" id="calc-ratio" min="1" max="25" step="0.5" value="16" />
+            </div>
+
+            <div class="calc-inputs-pair">
+              <div class="form-field">
+                <label for="calc-coffee">Coffee Dose (grams)</label>
+                <input type="number" id="calc-coffee" min="1" max="500" step="0.5" value="18" />
+              </div>
+
+              <div class="calc-equals" aria-hidden="true">&#8644;</div>
+
+              <div class="form-field">
+                <label for="calc-water">Water / Yield (ml)</label>
+                <input type="number" id="calc-water" min="1" max="8000" step="1" value="288" />
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-summary" id="calc-summary" aria-live="polite">
+            <div class="calc-summary-row">
+              <span>Active Recipe</span>
+              <strong id="calc-recipe-label">1 : 16</strong>
+            </div>
+            <div class="calc-summary-row">
+              <span>Suggested Bloom (2.5x)</span>
+              <strong id="calc-bloom">45 ml</strong>
+            </div>
+            <p class="calc-tip" id="calc-tip">18 g coffee to 288 ml water brews roughly 1 generous mug.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Fyn Roasters</span>
+        <p>Specialty Nordic coffee roastery &amp; tasting bar in Odense, crafting clean single-origin coffees for home brewers and cafés across Denmark.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Coffee Shop</a></li>
+          <li><a href="brewing.html">Brewing Guide</a></li>
+          <li><a href="visit.html">Visit &amp; Wholesale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Roastery &amp; Bar</h3>
+        <p class="footer-meta">Brandts Passage 29<br />5000 Odense C, Denmark</p>
+        <p class="footer-meta">Mon–Fri: 08:00 – 17:30<br />Sat–Sun: 09:00 – 16:00</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p class="footer-meta"><a href="mailto:hej@fynroasters.dk">hej@fynroasters.dk</a><br />+45 66 14 28 90</p>
+        <p class="footer-meta">CVR: 41289034</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Fyn Roasters Odense. Roasted with care on Funen.</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart" aria-hidden="true" tabindex="-1">
+    <div class="cart-drawer-header">
+      <h2>Your Coffee Bag</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-items-container">
+      <p class="cart-empty">Your bag is currently empty.</p>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cart-total">0 DKK</strong>
+      </div>
+      <p class="cart-shipping-note">Free shipping in Denmark on orders over 350 DKK.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Place Demo Order</button>
+      <p class="form-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+</body>
+</html>

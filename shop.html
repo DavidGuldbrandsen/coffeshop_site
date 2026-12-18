@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Shop — Fyn Roasters Odense</title>
+  <meta name="description" content="Browse Fyn Roasters' seasonal coffee catalog. Filter by Light, Medium, Dark, or Decaf roasts and order fresh beans in DKK." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Fyn Roasters Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.75" />
+          <path d="M18 7C12.5 11.5 12.5 24.5 18 29C23.5 24.5 23.5 11.5 18 7Z" stroke="#c85a32" stroke-width="1.75" />
+          <path d="M18 8.5C16.2 14 19.8 22 18 27.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Fyn Roasters</span>
+          <span class="brand-loc">Odense · Est. 2019</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link" aria-current="page">Shop</a>
+        <a href="brewing.html" class="nav-link">Brew Guide</a>
+        <a href="visit.html" class="nav-link">Visit &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-toggle" id="cart-toggle-btn" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle navigation menu" aria-controls="site-nav" aria-expanded="false">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Freshly Roasted in Odense</p>
+        <h1>Whole Bean Coffee Catalog</h1>
+        <p class="page-lead">Every 250g bag is roasted to order twice weekly. Choose your preferred roast profile below or open your bag anytime to adjust quantities.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="shop-controls" role="region" aria-label="Filter and sort coffee catalog">
+          <div class="filter-group" role="group" aria-label="Filter by roast level">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Roasts</button>
+            <button type="button" class="filter-btn" data-filter="Light" aria-pressed="false">Light</button>
+            <button type="button" class="filter-btn" data-filter="Medium" aria-pressed="false">Medium</button>
+            <button type="button" class="filter-btn" data-filter="Dark" aria-pressed="false">Dark</button>
+            <button type="button" class="filter-btn" data-filter="Decaf" aria-pressed="false">Decaf</button>
+          </div>
+
+          <div class="sort-group">
+            <label for="sort-select">Sort by:</label>
+            <select id="sort-select" class="select-input">
+              <option value="featured">Roaster's Pick</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="catalog-status" id="catalog-status" aria-live="polite">Showing 6 of 6 coffees</p>
+
+        <div class="card-grid three-col" id="shop-grid">
+          <article class="product-card" data-roast="Light" data-price="135" data-order="1">
+            <div class="product-card-top">
+              <span class="roast-pill roast-light">Light Roast</span>
+              <span class="origin-tag">Ethiopia</span>
+            </div>
+            <h3>Ethiopia Yirgacheffe Worka</h3>
+            <p class="tasting-notes">Jasmine blossom, bright bergamot, juicy white peach</p>
+            <p class="product-meta">Washed · 2,050 masl · Pour-Over &amp; AeroPress</p>
+            <div class="product-footer">
+              <span class="price">135 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="ethiopia-worka" data-name="Ethiopia Yirgacheffe Worka" data-price="135" data-roast="Light">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-roast="Light" data-price="145" data-order="2">
+            <div class="product-card-top">
+              <span class="roast-pill roast-light">Light Roast</span>
+              <span class="origin-tag">Colombia</span>
+            </div>
+            <h3>Colombia Huila El Paraíso</h3>
+            <p class="tasting-notes">Blood orange, wildflower honey, crisp red currant</p>
+            <p class="product-meta">Pink Bourbon · 1,850 masl · V60 &amp; Kalita</p>
+            <div class="product-footer">
+              <span class="price">145 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="colombia-paraiso" data-name="Colombia Huila El Paraíso" data-price="145" data-roast="Light">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-roast="Medium" data-price="125" data-order="3">
+            <div class="product-card-top">
+              <span class="roast-pill roast-medium">Medium Roast</span>
+              <span class="origin-tag">Guatemala</span>
+            </div>
+            <h3>Guatemala Antigua Medina</h3>
+            <p class="tasting-notes">Velvety milk chocolate, toasted almond, ripe red plum</p>
+            <p class="product-meta">Washed · 1,550 masl · Filter &amp; Espresso</p>
+            <div class="product-footer">
+              <span class="price">125 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="guatemala-medina" data-name="Guatemala Antigua Medina" data-price="125" data-roast="Medium">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-roast="Medium" data-price="115" data-order="4">
+            <div class="product-card-top">
+              <span class="roast-pill roast-medium">Medium Roast</span>
+              <span class="origin-tag">Brazil</span>
+            </div>
+            <h3>Brazil Cerrado Daterra</h3>
+            <p class="tasting-notes">Roasted hazelnut, salted caramel, smooth cocoa nib</p>
+            <p class="product-meta">Pulped Natural · 1,150 masl · Espresso &amp; Milk</p>
+            <div class="product-footer">
+              <span class="price">115 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="brazil-daterra" data-name="Brazil Cerrado Daterra" data-price="115" data-roast="Medium">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-roast="Dark" data-price="130" data-order="5">
+            <div class="product-card-top">
+              <span class="roast-pill roast-dark">Dark Roast</span>
+              <span class="origin-tag">Sumatra</span>
+            </div>
+            <h3>Sumatra Mandheling Gayo</h3>
+            <p class="tasting-notes">70% dark cacao, cedarwood warmth, spiced dried fig</p>
+            <p class="product-meta">Wet-Hulled · 1,450 masl · Espresso &amp; French Press</p>
+            <div class="product-footer">
+              <span class="price">130 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="sumatra-gayo" data-name="Sumatra Mandheling Gayo" data-price="130" data-roast="Dark">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-roast="Decaf" data-price="135" data-order="6">
+            <div class="product-card-top">
+              <span class="roast-pill roast-decaf">Decaf</span>
+              <span class="origin-tag">Peru</span>
+            </div>
+            <h3>Peru Andes Swiss Water</h3>
+            <p class="tasting-notes">Brown sugar sweetness, baked apple, toasted almond</p>
+            <p class="product-meta">Chemical-Free Swiss Water · 1,700 masl · All Methods</p>
+            <div class="product-footer">
+              <span class="price">135 DKK <small>/ 250g</small></span>
+              <button type="button" class="btn btn-sm btn-primary add-to-cart-btn" data-id="peru-decaf" data-name="Peru Andes Swiss Water" data-price="135" data-roast="Decaf">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Fyn Roasters</span>
+        <p>Specialty Nordic coffee roastery &amp; tasting bar in Odense, crafting clean single-origin coffees for home brewers and cafés across Denmark.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Coffee Shop</a></li>
+          <li><a href="brewing.html">Brewing Guide</a></li>
+          <li><a href="visit.html">Visit &amp; Wholesale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Roastery &amp; Bar</h3>
+        <p class="footer-meta">Brandts Passage 29<br />5000 Odense C, Denmark</p>
+        <p class="footer-meta">Mon–Fri: 08:00 – 17:30<br />Sat–Sun: 09:00 – 16:00</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p class="footer-meta"><a href="mailto:hej@fynroasters.dk">hej@fynroasters.dk</a><br />+45 66 14 28 90</p>
+        <p class="footer-meta">CVR: 41289034</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Fyn Roasters Odense. Roasted with care on Funen.</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart" aria-hidden="true" tabindex="-1">
+    <div class="cart-drawer-header">
+      <h2>Your Coffee Bag</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-items-container">
+      <p class="cart-empty">Your bag is currently empty.</p>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cart-total">0 DKK</strong>
+      </div>
+      <p class="cart-shipping-note">Free shipping in Denmark on orders over 350 DKK.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Place Demo Order</button>
+      <p class="form-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+</body>
+</html>
